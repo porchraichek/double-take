@@ -6,7 +6,9 @@
 // library. The game: a spot-the-difference hunt over three hand-drawn scenes —
 // Sunny Garden, Harbor at Dusk, Moonlit Street — with 5, then 7, then 9 differences
 // hidden in the right-hand picture, a clock, hints, and a counter of how many
-// remain. Screenshots live in screenshots/ (the first by name is the cover).
+// remain. Screenshots live in screenshots/ (the first by name is the cover, a
+// mid-hunt frame with rings on the differences found and the counter showing
+// how many remain).
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
